@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.fung2222.hkmbti",
@@ -9,6 +11,18 @@
         "CC:3B:1C:BE:D2:41:8B:20:FC:B7:D0:2C:15:A7:97:AA:9F:85:31:81:36:7B:E4:43:24:09:28:AC:F8:02:7F:EA",
         "78:51:73:12:4E:8D:BD:59:05:6B:2D:39:E3:DA:B6:32:ED:F4:87:D5:E5:9B:85:FA:22:F9:0C:7E:62:07:18:91",
         "C0:C6:EE:BD:42:62:D1:CB:F6:CF:1F:11:F5:D0:B1:38:5C:A7:25:A0:39:F1:C6:9C:F3:27:1E:38:BE:4D:04:4D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fung2222.uapintel",
+      "sha256_cert_fingerprints": [
+        "D0:FA:4D:D5:75:4C:F8:E4:04:8E:87:1B:14:E3:15:1A:9A:61:5D:A6:53:F9:68:77:77:BB:7A:47:24:3A:FC:36"
       ]
     }
   }
