@@ -22,7 +22,8 @@
       "namespace": "android_app",
       "package_name": "com.fung2222.uapintel",
       "sha256_cert_fingerprints": [
-        "D0:FA:4D:D5:75:4C:F8:E4:04:8E:87:1B:14:E3:15:1A:9A:61:5D:A6:53:F9:68:77:77:BB:7A:47:24:3A:FC:36"
+        "D0:FA:4D:D5:75:4C:F8:E4:04:8E:87:1B:14:E3:15:1A:9A:61:5D:A6:53:F9:68:77:77:BB:7A:47:24:3A:FC:36",
+        "F1:2C:C2:E0:8C:73:34:5B:7B:F6:00:DE:DF:22:6B:1F:8D:E0:7D:3A:58:3F:7C:D6:BF:1A:11:FD:43:3A:5B:51"
       ]
     }
   }
